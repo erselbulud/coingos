@@ -1,0 +1,24 @@
+.rules-price-refresh{position:relative;overflow:hidden}
+body:has(#cryptoOpenCost) .tx-summary{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1100px){body:has(#cryptoOpenCost) .tx-summary{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){body:has(#cryptoOpenCost) .tx-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.crypto-toolbar-filters .rules-select-trigger:has(+ #basketFilter){width:184px;min-width:184px;flex:none}
+.crypto-toolbar-filters .rules-select-trigger:has(+ #statusFilter){width:168px;min-width:168px;flex:none}
+.crypto-toolbar-filters .rules-select-trigger:has(+ [data-rules-crypto-price-filter]){width:286px;min-width:286px;flex:none}
+#refreshCryptoPrices{width:196px;min-width:196px;flex:none}
+.rules-price-refresh-label{transition:opacity .18s ease}
+.rules-price-refresh-loading .rules-price-refresh-label{opacity:0}
+.rules-price-refresh-flow{position:absolute;inset:1px;display:none;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;border-radius:inherit}
+.rules-price-refresh-loading .rules-price-refresh-flow{display:flex}
+.rules-price-coin{position:absolute;display:grid;place-items:center;width:23px;height:23px;font-size:21px;font-weight:700;line-height:1;opacity:0;animation:rules-price-flow 1.8s ease-in-out infinite}
+.rules-price-coin svg{display:block;width:21px;height:21px}
+.rules-price-bitcoin{color:#f6ad38;animation-delay:0s}
+.rules-price-ethereum{color:#a8a4ff;animation-delay:-.6s}
+.rules-price-solana{color:#72e7c7;animation-delay:-1.2s}
+.rules-price-refresh-complete::after,.rules-price-refresh-failed::after{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:16px;line-height:1}
+.rules-price-refresh-complete::after{content:"✓";color:var(--lime)}
+.rules-price-refresh-failed::after{content:"!";color:#ff898b}
+.rules-price-refresh-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@keyframes rules-price-flow{0%{transform:translateY(-34px) scale(.75);opacity:0}18%,43%{transform:translateY(0) scale(1);opacity:1}67%,100%{transform:translateY(32px) scale(.78);opacity:0}}
+@media(prefers-reduced-motion:reduce){.rules-price-coin{animation:none;opacity:0}.rules-price-bitcoin{opacity:1}}
+

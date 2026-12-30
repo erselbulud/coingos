@@ -1,0 +1,22 @@
+/* Keep the focus ring inside each control so clipped dialog bodies cannot cut off an edge. */
+:is(input,select,textarea,.dropdown-control,.rules-select-trigger):focus-visible{outline:1.6px solid var(--lime)!important;outline-offset:-2px!important}
+
+/* Dashboard recent activity: stable, left-aligned date and amount columns. */
+.bottom .transactions{justify-content:flex-start;gap:18px}
+.bottom .transactions .transaction{grid-template-columns:34px minmax(0,1fr) 104px 104px;column-gap:14px;min-width:0}
+.bottom .transactions .transaction>div{min-width:0}
+.bottom .transactions .transaction-title,.bottom .transactions .transaction-sub{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bottom .transactions .transaction-date,.bottom .transactions .transaction-amount{display:block;width:100%;min-width:0;margin-left:0;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:720px){.bottom .transactions .transaction{grid-template-columns:32px minmax(0,1fr) 84px 78px;column-gap:8px}.bottom .transactions .transaction-date,.bottom .transactions .transaction-amount{font-size:12px}}
+
+/* Three income views share the existing Dashboard stat card and corner control. */
+.rules-income-cycle .arrow{cursor:pointer}
+.rules-income-cycle .arrow svg{display:block;width:34px;height:34px;overflow:visible}
+.rules-income-arc,.rules-income-pointer path{fill:none;stroke-linecap:round;stroke-width:2.4}
+.rules-income-arc{stroke:color-mix(in srgb,var(--muted) 58%,var(--card))}
+.rules-income-arc.is-active,.rules-income-pointer path{stroke:var(--lime)}
+.rules-income-pointer{transform-origin:12px 12px;transform-box:view-box;transition:transform 220ms ease}
+.rules-income-cycle .arrow:focus-visible{outline:1.6px solid var(--lime);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.rules-income-pointer{transition:none}}
+@media(max-width:720px){.rules-income-cycle .arrow svg{width:28px;height:28px}}
+

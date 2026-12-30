@@ -1,0 +1,107 @@
+.rules-credit-cards{margin-top:12px}
+.rules-debt-overview{display:grid;grid-template-columns:1fr;gap:12px;align-items:stretch}
+.rules-debt-overview.has-cards{grid-template-columns:minmax(0,3.01fr) minmax(0,.99fr)}
+.rules-debt-overview>.tx-summary{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));height:100%}
+.rules-debt-overview .rules-credit-cards{margin-top:0;min-width:0;display:flex;flex-direction:column;gap:10px}
+.rules-debt-overview .rules-credit-cards[hidden],.rules-debt-overview .rules-credit-card[hidden],.rules-debt-overview .rules-card-navigation[hidden]{display:none!important}
+.rules-debt-overview .rules-credit-grid{display:block;flex:none;min-height:0;width:100%}
+.rules-debt-overview .rules-credit-card{box-sizing:border-box;width:100%;height:auto;min-height:0;aspect-ratio:103.2/65.1}
+.rules-card-navigation{margin-top:auto;display:flex;align-items:center;gap:6.6px;min-width:0;width:100%}
+.rules-card-navigation>[data-rules-card-step]{width:45.1px;height:45.54px;flex:none;background:var(--dropdown-bg,var(--card));color:var(--text,#edf0f2);font:inherit;font-size:calc(var(--dropdown-font-size,14px) * 1.2);cursor:pointer}
+.rules-card-navigation>select,.rules-card-navigation>.rules-select-trigger{flex:1 1 auto;width:0;min-width:0;height:45.54px;min-height:0;font-size:var(--dropdown-font-size,14px);font-weight:400}
+.rules-card-navigation>:is(button,select){border:0;border-radius:10px;box-shadow:none}
+.rules-card-navigation>:is(button,select):hover{background-color:#272d31}
+@media(max-width:1100px){.rules-debt-overview.has-cards{grid-template-columns:1fr}.rules-debt-overview .rules-credit-cards{width:min(99%,465.3px)}}
+@media(max-width:620px){.rules-debt-overview>.tx-summary{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}}
+.rules-credit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(0,calc((100% - 36px) / 4 * 1.045)));gap:12px;align-items:start}
+.rules-credit-card{position:relative;display:grid;grid-template-rows:minmax(min-content,1fr) auto minmax(min-content,1fr);row-gap:8px;overflow:visible!important;min-height:191.2px}
+.rules-card-header{align-self:start;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:5px 5px 0 0}
+.rules-card-header>.stat-label{min-width:0;margin:0;font-size:20px;line-height:1.3;overflow-wrap:anywhere}
+.rules-card-middle{display:flex;align-items:center;justify-content:space-between}
+.rules-card-chip{display:block;width:48px;height:35px;stroke:#856333;stroke-width:.7}
+.rules-card-chip path{fill:none}
+.rules-card-contactless{flex:none;width:27px;height:27px;stroke:var(--text,#edf0f2);stroke-width:2.2;stroke-linecap:round}
+.rules-card-debt-label{display:block;color:var(--muted);font-size:11px;margin-bottom:8px}
+.rules-credit-card>.stat-value{margin:0 0 20px!important}
+.rules-credit-card>.stat-note{align-self:end;display:grid!important;grid-template-columns:1.15fr .9fr 1.2fr;gap:12px;margin:0 0 6px!important}
+.rules-credit-card .rules-card-debt-label{margin:0;font-size:inherit}
+.rules-credit-card .rules-card-current .stat-value{font-size:15px;font-weight:400;line-height:inherit;letter-spacing:normal;color:var(--text,#edf0f2);font-variant-numeric:tabular-nums}
+.rules-credit-card>.stat-note>span>span:first-child{min-height:17px}
+.rules-credit-card>.stat-note>span{display:flex;flex-direction:column;gap:7px;min-width:0}
+.rules-credit-card>.stat-note>span>strong{font-size:15px;color:var(--text,#edf0f2);font-weight:400;overflow-wrap:anywhere}
+.rules-card-menu{position:relative;z-index:3;font-size:11px;line-height:normal}
+.rules-card-menu[open]{z-index:20}
+.rules-card-menu>summary{list-style:none;cursor:pointer;display:flex;align-items:center;font-size:12.1px;gap:8.8px;padding:8.8px 11px;border:1px solid var(--line);border-radius:9px;color:var(--muted);background:var(--card)}
+.rules-card-menu>summary::-webkit-details-marker{display:none}
+.rules-card-menu>summary svg{width:15.4px;height:15.4px;fill:none;stroke:currentColor;stroke-width:1.7}
+.rules-card-menu-panel{position:absolute;right:0;top:calc(100% + 6px);width:220px;max-width:calc(100vw - 60px);padding:8px;background:#252c2d;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px #0004}
+.rules-card-menu-panel>button{display:block;width:100%;text-align:left;padding:10px;border-radius:7px}
+.rules-card-menu-panel>button:hover{background:#343c3e}
+.rules-card-menu-panel .rules-credit-statements{padding:8px}
+.rules-credit-actions{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px}
+.rules-credit-statements{margin-top:12px;font-size:12px;color:var(--muted)}
+.rules-credit-statements summary{cursor:pointer}
+.rules-credit-statement{display:flex;flex-direction:column;gap:6px;margin-top:14px;overflow-wrap:anywhere}
+.rules-credit-statement strong{font-weight:400;color:var(--text)}
+@media(max-width:1000px){.rules-credit-grid{grid-template-columns:repeat(auto-fill,minmax(0,calc((100% - 12px) / 2 * 1.045)))}}
+@media(max-width:720px){.rules-credit-cards{margin-top:9px}.rules-credit-grid{grid-template-columns:95%;gap:9px}.rules-credit-card{min-height:183.2px}.rules-credit-card .rules-card-current .stat-value{font-size:21px}}
+.bottom>.goals.rules-summary-pair{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;height:auto;min-width:0;padding:0;background:transparent;border:0;border-radius:0;align-content:start}
+@media(max-width:720px){.bottom>.goals.rules-summary-pair{gap:9px}}
+.rules-native-select{display:none!important}
+.rules-select-trigger{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
+.tx-field>.rules-select-trigger{width:100%}
+.rules-select-options{position:fixed;inset:auto;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--card);color:#f5f6f6;overflow-y:auto;overscroll-behavior:contain;z-index:10000;box-shadow:0 8px 24px #0005;scrollbar-width:none;-ms-overflow-style:none}
+.rules-select-options::-webkit-scrollbar{display:none;width:0;height:0}
+.rules-category-options .rules-select-option{white-space:normal;height:auto;overflow-wrap:anywhere}
+.rules-select-option{display:block;width:100%;height:36px;min-height:36px;padding:0 16px;border:0;background:transparent;color:inherit;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:inherit}
+.rules-select-option:hover,.rules-select-option.rules-select-cursor{background:#343c40}
+.rules-select-option[aria-selected=true]{color:var(--lime)}
+.rules-select-option:disabled{opacity:.4;cursor:not-allowed}
+.rules-language-menu{padding:12px 10px;border-bottom:1px solid var(--line)}
+.rules-language-menu>label{display:block;margin-bottom:8px;color:var(--muted);font-size:12px;font-weight:400}
+.cloud-account-menu .rules-language-menu>.rules-select-trigger{width:100%;height:var(--dropdown-height);margin:0;padding:0 42px 0 16px;border:1px solid var(--dropdown-border);border-radius:var(--dropdown-radius);background-color:var(--dropdown-bg);color:var(--dropdown-text);font-family:inherit;font-size:12px;font-weight:400;text-align:left}
+.cloud-account-menu .rules-language-menu>.rules-select-trigger{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='m2 4 4 4 4-4' stroke='%23d9dfe3' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-position:right 18px center;background-size:12px;background-repeat:no-repeat}
+.cloud-account-menu .rules-language-menu .rules-select-option{height:36px;min-height:36px;margin:0;padding:0 16px;border:0;border-radius:0;font:inherit;font-size:12px;font-weight:400}
+.rules-file-native{position:absolute!important;width:1px!important;height:1px!important;opacity:0;clip-path:inset(50%);overflow:hidden}
+.rules-file-control{display:inline-flex;align-items:center;gap:12px;max-width:100%;min-width:0}
+.rules-file-name{color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rules-debt-dialog{width:min(1180px,calc(100vw - 32px))!important;height:min(720px,calc(100dvh - 24px));max-height:calc(100dvh - 24px);box-sizing:border-box}
+.rules-debt-dialog[open]{display:flex;flex-direction:column}
+.rules-debt-dialog>.tx-form{display:flex;flex-direction:column;flex:1;min-height:0;margin-top:18px}
+.rules-debt-dialog .tx-fields{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px;align-content:start}
+.rules-debt-dialog .tx-dialog-actions{margin-top:auto;padding-top:8px}
+.rules-debt-dialog label.tx-field-wide:has(textarea){grid-column:span 2}
+.rules-opening-debt-choice{grid-column:1/-1;display:flex;align-items:center;gap:8px;position:relative;min-height:22px}
+.rules-debt-tooltip{position:relative;display:inline-flex}
+.rules-debt-info{display:grid;place-items:center;width:19px;height:19px;border:1px solid var(--muted);border-radius:50%;padding:0;background:transparent;color:var(--muted);font:inherit;font-size:12px;cursor:help}
+.rules-debt-tooltip>[role=tooltip]{display:none;position:absolute;left:0;bottom:calc(100% + 8px);width:min(330px,70vw);padding:12px;border:1px solid var(--line);border-radius:10px;background:#252c2d;color:#edf0f2;font-size:12px;line-height:1.6;z-index:30;box-shadow:0 8px 30px #0005}
+.rules-debt-tooltip:hover>[role=tooltip],.rules-debt-tooltip:focus-within>[role=tooltip],.rules-debt-tooltip.is-open>[role=tooltip]{display:block}
+.rules-card-date-heading{display:inline-flex;align-items:center;gap:8px}
+@media(max-width:760px){.rules-debt-dialog{height:auto;max-height:calc(100dvh - 20px);overflow-y:auto}.rules-debt-dialog .tx-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.rules-debt-dialog label.tx-field-wide:has(textarea){grid-column:1/-1}.rules-debt-tooltip>[role=tooltip]{left:auto;right:0}}
+@media(max-width:430px){.rules-debt-dialog .tx-fields{grid-template-columns:1fr}.rules-debt-dialog label.tx-field-wide:has(textarea){grid-column:auto}}
+
+[id$="--debtsView"]>.balance-grid{grid-template-columns:minmax(0,1fr)}
+.rules-debt-body{min-height:0;overflow:auto;scrollbar-width:none;-ms-overflow-style:none;padding:2px 2px 12px}
+.rules-debt-body::-webkit-scrollbar,.rules-loan-plan-table::-webkit-scrollbar{display:none;width:0;height:0}
+.rules-debt-dialog .tx-fields{grid-template-columns:repeat(5,minmax(0,1fr))}
+.rules-debt-dialog .rules-debt-name{grid-column:span 2}
+.rules-loan-schedule{margin-top:18px}
+.rules-loan-plan-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.rules-loan-plan-actions .tx-button{font-size:12px;padding:0 16px}
+.rules-loan-plan-table{overflow:auto;scrollbar-width:none;margin-top:18px}
+.rules-loan-plan-table table{min-width:970px;font-size:12px}
+.rules-loan-plan-table .tx-input{height:34px;padding:0 7px;max-width:112px;font-size:12px}
+.rules-loan-plan-table td,.rules-loan-plan-table th{padding:12px 8px}
+.rules-loan-plan-table th:first-child,.rules-loan-plan-table td:first-child{padding-left:8px}
+.rules-loan-plan-table button:disabled{color:var(--muted);cursor:default}
+.rules-plan-invalid{color:#ff686b}
+.rules-loan-json-help{margin-top:14px;color:var(--muted);font-size:12px}
+.rules-loan-json-help code{display:block;white-space:pre-wrap;padding:12px 0}
+@media(max-width:1000px){.rules-debt-dialog .tx-fields{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.rules-debt-dialog .tx-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.rules-debt-dialog .rules-debt-name{grid-column:1/-1}}
+
+html:has(.rules-debt-dialog[open]){overflow:hidden}
+
+.rules-debt-dialog{height:min(720px,calc(100dvh - 24px))!important;overflow:hidden!important}.rules-debt-body{flex:1}
+
+

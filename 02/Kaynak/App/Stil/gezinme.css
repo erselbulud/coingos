@@ -1,0 +1,41 @@
+/* Shared navigation links */
+.round{text-decoration:none}.nav{z-index:3}
+
+/* One continuous SVG contour replaces the layered corner cutouts. Solid fills overlap by 1px to prevent hairline seams at fractional zoom. */
+.dashboard-page .stat{background-color:transparent;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath fill='%231e2226' d='M0 0H14Q28 0 28 14V24Q28 52 56 52H66Q80 52 80 66V80H0Z'/%3E%3C/svg%3E"),linear-gradient(var(--card),var(--card)),linear-gradient(var(--card),var(--card));background-position:top right,top left,bottom right;background-size:80px 80px,calc(100% - 79px) 100%,100% calc(100% - 79px);background-repeat:no-repeat}
+.dashboard-page .stat::before,.dashboard-page .stat::after{display:none}
+@media(max-width:720px){.dashboard-page .stat{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath fill='%231e2226' d='M0 0H9Q21 0 21 12V19Q21 43 45 43H52Q64 43 64 55V64H0Z'/%3E%3C/svg%3E"),linear-gradient(var(--card),var(--card)),linear-gradient(var(--card),var(--card));background-size:64px 64px,calc(100% - 63px) 100%,100% calc(100% - 63px)}}
+
+/* Transparent personal logo, aligned with the page title. The tightly cropped artwork uses 70.8% of the slot to render 10% smaller than the previous padded image; navigation alignment is unchanged. */
+.sidebar{position:relative}.sidebar-brand{position:absolute;top:14px;left:50%;transform:translateX(-50%);overflow:hidden;isolation:isolate;background:transparent;pointer-events:none}.sidebar-brand img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:70.8%;height:70.8%;max-width:none;object-fit:contain;mix-blend-mode:normal;user-select:none}
+@media(max-width:720px){.sidebar-brand{top:12.25px}}
+
+/* Dashboard-wide period controls share the existing dropdown dimensions. */
+.dashboard-header{justify-content:space-between;gap:16px;padding:17px 0}.dashboard-filters{display:flex;align-items:center;gap:12px}.dashboard-filter{display:flex;align-items:center;gap:9px}.dashboard-filter select{min-width:128px}.dashboard-period-note{font-size:11px;color:var(--muted)}.dashboard-no-results{color:var(--muted);font-size:12px;line-height:1.7;padding:20px 0}.dashboard-header select{max-width:200px}
+@media(max-width:720px){.dashboard-header{flex-wrap:wrap;padding:14.5px 0 14px;gap:14px}.dashboard-filters{width:100%;gap:9px}.dashboard-filter{flex:1;min-width:0;flex-direction:column;align-items:flex-start;gap:7px}.dashboard-filter select{width:100%;min-width:0;max-width:none}}
+.dashboard-page .spending-card .card-head{flex-wrap:wrap}
+
+/* Header filters use a borderless rounded rectangle, separate from other dropdown styles. */
+.dashboard-filters .dropdown-control{border:0;border-radius:10px;box-shadow:none}.dashboard-filters .dropdown-control:hover{background-color:#272d31}
+
+/* Keep navigation and page actions visible while the content scrolls. */
+.app>.sidebar{position:sticky;top:0;align-self:start;height:max-content;z-index:120;background:var(--bg)}
+.app>main>header{position:sticky;top:0;z-index:100;background:var(--bg)}
+.app>.sidebar>.nav{position:static}
+
+.dashboard-realized{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:12px}.dashboard-realized p{margin:8px 0 0}.dashboard-realized-result{display:flex;flex-direction:column;align-items:flex-end;gap:8px}.dashboard-realized-result strong{font-size:26px;line-height:1.2;font-weight:400;font-variant-numeric:tabular-nums}.dashboard-realized-result>span{text-align:right}@media(max-width:720px){.dashboard-realized{align-items:flex-start;gap:12px}.dashboard-realized-result strong{font-size:23px}}
+
+.bottom .transactions .transaction{grid-template-columns:34px minmax(0,1fr) max-content max-content;column-gap:14px}.bottom .transactions .transaction-date{white-space:nowrap}.bottom .transactions .transaction-amount{margin-left:6px}.recent-category-icon svg{display:block;width:19px;height:19px;flex:none}
+
+/* Full-height navigation rail; page branding belongs to the header. */
+.app>.sidebar{height:100vh;height:100dvh;padding-top:14px;padding-bottom:20px;gap:0}.app>.sidebar>.nav{margin-top:0}.app>main>header{padding-right:52px}.header-brand{position:absolute;right:0;top:14px;width:46px;height:46px;display:grid;place-items:center;pointer-events:none}.header-brand img{width:70.8%;height:70.8%;object-fit:contain;user-select:none}@media(max-width:720px){.app>.sidebar{padding-top:12.25px;padding-bottom:16px}.app>main>header{padding-right:48px}.header-brand{top:12.25px;width:36px;height:36px}}@media(max-height:480px){.app>.sidebar>.nav{max-height:calc(100dvh - 92px);overflow-y:auto;scrollbar-width:none}.app>.sidebar>.nav::-webkit-scrollbar{display:none}}
+
+.app{padding-bottom:0}.app>main{padding-bottom:15px}@media(max-width:720px){.app>main{padding-bottom:20px}}
+
+/* Mobile navigation overlays the page instead of reserving a rail. */
+.round.mobile-menu-toggle,.mobile-drawer-heading,.mobile-menu-backdrop,.nav-label{display:none}body.mobile-navigation-open{overflow:hidden}
+@media(max-width:720px){.app{grid-template-columns:minmax(0,1fr);padding-left:14px;padding-right:14px}.app>.sidebar{position:fixed;inset:0 auto 0 0;width:min(280px,calc(100vw - 40px));height:100vh;height:100dvh;padding:14px 16px 76px;z-index:300;align-items:stretch;transform:translateX(-105%);visibility:hidden;pointer-events:none;transition:transform .18s ease,visibility .18s;box-shadow:12px 0 32px #0005}.mobile-menu-open .app>.sidebar{transform:translateX(0);visibility:visible;pointer-events:auto}.mobile-drawer-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:36px;margin-bottom:14px;font-size:17px}.mobile-drawer-close{display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:50%;background:#1e2327;color:#f5f6f6;padding:0}.mobile-drawer-close svg{width:19px;height:19px}.app>.sidebar>.nav{width:100%;max-height:calc(100dvh - 154px);gap:8px;overflow-y:auto;scrollbar-width:none}.sidebar .nav .round{display:flex;align-items:center;justify-content:flex-start;width:100%;height:46px;flex:none;padding:0 14px;gap:14px;border-radius:12px;text-decoration:none}.sidebar .nav .nav-label{display:block;font-size:14px}.sidebar .tooltip:after{display:none}.round.mobile-menu-toggle{display:grid;flex:none;width:36px;height:36px;padding:0}.round.mobile-menu-toggle svg{width:19px;height:19px}.app>main>header{padding-right:0;column-gap:10px}.app>main>header h1{flex:1;min-width:0;padding-right:46px}.app>main>header .dashboard-filters,.app>main>header .tx-actions{flex-basis:100%;width:100%;min-width:0}.app>main>header .tx-actions{flex-wrap:wrap;gap:8px}.mobile-menu-backdrop{display:block;position:fixed;inset:0;z-index:200;border:0;background:#0008;cursor:default;padding:0}}
+@media(prefers-reduced-motion:reduce){.app>.sidebar{transition:none}}
+
+@media(max-width:360px){.dashboard-page .stats .stat-label{padding-right:34px;min-height:33px;line-height:1.35}}
+

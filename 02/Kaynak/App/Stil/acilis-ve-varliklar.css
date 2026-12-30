@@ -1,0 +1,44 @@
+/* Opening assets retain separate blocks, with currency beside each title. */
+.rules-opening-dialog .tx-fields:has(>.rules-opening-asset){grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rules-opening-dialog .rules-opening-asset{grid-column:auto}
+.rules-opening-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}
+.rules-opening-dialog .rules-opening-heading h3{margin:0;min-width:0}
+.rules-opening-dialog .rules-opening-heading .tx-field{flex:0 0 90px;width:90px}
+.rules-opening-heading .dropdown-control{width:100%;min-width:0;padding:0 28px 0 12px;height:36px}
+@media(max-width:900px){.rules-opening-dialog .tx-fields:has(>.rules-opening-asset){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rules-opening-dialog .tx-fields:has(>.rules-opening-asset){grid-template-columns:minmax(0,1fr)}}
+
+.rules-cash-details{display:block;min-width:0}
+.rules-cash-details .rules-info-card{margin:0;min-width:0}
+[data-rules-difference]>span{display:inline-flex;gap:12px;margin-right:24px}
+[data-rules-difference] strong{font-weight:500;color:var(--text,#edf0f2)}
+
+.tx-table-wrap.rules-ledger-scroll{overflow:auto;scrollbar-width:none}
+.tx-table-wrap.rules-ledger-scroll::-webkit-scrollbar{display:none}
+.rules-ledger-scroll thead{position:sticky;top:0;z-index:2;background:#1b2023}
+
+.portfolio-layout.rules-investment-wide{grid-template-columns:minmax(0,1fr)}
+.rules-investment-wide>.portfolio-side[hidden]{display:none}
+.rules-investment-dialog .tx-fields{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px 18px;align-content:start}
+.rules-investment-dialog .tx-fields>.tx-field{grid-column:span 2;min-width:0}
+.rules-investment-dialog .tx-fields>.tx-field:has(#tradeDate),.rules-investment-dialog .tx-fields>.tx-field:has(#tradeSide){grid-column:span 3}
+.rules-investment-dialog .tx-fields>.rules-investment-category{grid-column:span 2}
+.rules-investment-dialog .tx-fields>.rules-investment-detail{grid-column:span 4}
+.rules-investment-dialog .tx-fields>.tx-field-wide{grid-column:1/-1}
+.rules-investment-dialog .tx-fields>[hidden]{display:none!important}
+.rules-investment-dialog .tx-conversion[hidden]{display:none!important}
+@media(max-width:760px){.rules-investment-dialog .tx-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.rules-investment-dialog .tx-fields>.tx-field,.rules-investment-dialog .tx-fields>.tx-field:has(#tradeDate),.rules-investment-dialog .tx-fields>.tx-field:has(#tradeSide),.rules-investment-dialog .tx-fields>.rules-investment-category,.rules-investment-dialog .tx-fields>.rules-investment-detail{grid-column:span 1}}
+@media(max-width:480px){.rules-investment-dialog .tx-fields{grid-template-columns:minmax(0,1fr)}}
+
+.balance-grid.rules-assets-wide{grid-template-columns:minmax(0,1fr)}
+.rules-assets-wide>.balance-side[hidden]{display:none}
+
+.rules-crypto-actions{display:flex;gap:8px;min-width:66px;justify-content:flex-end}
+.crypto-toolbar-filters{flex-wrap:wrap}
+
+.rules-crypto-actions{padding-left:25px;min-width:91px}.rules-crypto-actions .crypto-price-warning{left:0}
+
+.rules-investment-row-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;min-width:66px}
+
+.rules-opening-dialog .rules-opening-asset>h3{min-height:36px;display:flex;align-items:center}
+

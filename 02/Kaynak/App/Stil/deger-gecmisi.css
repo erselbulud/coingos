@@ -1,0 +1,17 @@
+/* Valuation history scrolls independently inside the existing asset popup. */
+.rules-asset-editor{display:contents}
+.rules-asset-dialog .rules-asset-history[hidden]{display:none!important}
+.rules-asset-history-open .rules-dialog-body{display:flex;flex-direction:column;overflow:hidden!important}
+.rules-asset-history-open .rules-asset-editor{display:block;flex:0 1 auto;min-height:0;max-height:calc(100% - 120px);overflow:auto;scrollbar-width:none}
+.rules-asset-history{display:flex;flex-direction:column;flex:1 0 100px;min-height:100px;max-height:240px;margin-top:16px;overflow:hidden}
+.rules-asset-history h3{margin:0 0 10px;font-size:16px;font-weight:400}
+.rules-asset-history-scroll{overflow:auto;min-height:0;flex:1;overscroll-behavior:contain;scrollbar-width:none;border-radius:10px;background:#171b1e}
+.rules-asset-history .tx-table{white-space:normal;table-layout:fixed}
+.rules-asset-history .tx-table th{position:sticky;top:0;z-index:1}
+.rules-asset-history .tx-table th,.rules-asset-history .tx-table td{padding:10px 14px}
+.rules-asset-history .tx-section-caption{padding:12px 14px;margin:0}
+
+.rules-asset-history-open .tx-form-error:empty{display:none}
+
+.rules-payment-opening-choice .rules-debt-tooltip>[role=tooltip]{width:min(330px,55vw)}
+

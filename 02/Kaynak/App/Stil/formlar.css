@@ -1,0 +1,41 @@
+/* Keep action headings and their icon pair on the same center line. */
+.tx-table th.rules-actions-column,.tx-table td.rules-actions-column{text-align:center;padding-left:12px;padding-right:12px}
+.rules-actions-column>.tx-row-actions,.rules-actions-column>.debt-row-actions,.rules-actions-column>.crypto-row-actions{justify-content:center}
+.rules-actions-column>.rules-crypto-actions{padding-left:0}
+.rules-actions-column>.rules-crypto-actions .crypto-price-warning{left:-22px}
+.rules-income-ledger th:nth-child(5),.rules-income-ledger td:nth-child(5){display:none}
+
+/* Shared deletion preview: identity and amount are separate columns. */
+dialog.rules-delete-dialog{width:min(640px,calc(100vw - 28px));height:auto}
+.rules-delete-summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;background:#151a1c;border-radius:12px;padding:18px;min-width:0}
+.rules-delete-summary>div{display:flex;flex-direction:column;gap:10px;min-width:0}
+.rules-delete-label{font-size:12px;color:var(--muted,#aab3b8)}
+.rules-delete-summary strong{font-size:18px;font-weight:500;color:var(--text,#edf0f2);line-height:1.5;overflow-wrap:anywhere}
+.rules-delete-note{margin:16px 0 0;line-height:1.65}
+.rules-delete-dialog .tx-delete-text{margin:20px 0 0}
+
+dialog.rules-delete-dialog{height:fit-content!important;min-height:0!important}
+.rules-delete-dialog>.rules-dialog-body,.rules-delete-dialog>.tx-form,.rules-delete-dialog .rules-dialog-body{flex:0 1 auto}
+
+/* Asset identity/type share a half-width row; details use equal thirds. */
+.rules-asset-heading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:18px}
+.rules-asset-identity{min-width:0}
+.rules-asset-dialog .rules-asset-heading .asset-side-field{margin:0}
+.rules-asset-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rules-asset-grid>.tx-field{grid-column:auto}
+.rules-expense-dialog .rules-asset-grid>.expense-suggestions,.rules-expense-dialog .rules-asset-grid>.tx-conversion{grid-column:1/-1}
+.rules-asset-options{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:18px}
+@media(max-width:720px){.rules-asset-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.rules-asset-heading,.rules-asset-grid{grid-template-columns:minmax(0,1fr)}}
+
+.rules-secondary-row-actions{text-align:center;margin-top:8px}
+.tx-table th.rules-actions-column,.tx-table td.rules-actions-column{padding-left:12px!important;padding-right:12px!important}
+
+.tx-main:has(.rules-income-ledger){align-items:stretch;--income-panel-min-height:340px}
+.tx-main:has(.rules-income-ledger) .tx-ledger,
+.tx-main:has(.rules-income-ledger) .tx-category-card{min-height:var(--income-panel-min-height);box-sizing:border-box}
+.tx-main:has(.rules-income-ledger) .tx-category-card{flex:1}
+.tx-main:has(.rules-income-ledger) .tx-ledger{display:flex;flex-direction:column}
+.tx-main:has(.rules-income-ledger) .tx-table-footer{margin-top:auto}
+.tx-main:has(.rules-income-ledger) .tx-category-card>.tx-category-list{margin-top:18px}
+

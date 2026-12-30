@@ -1,0 +1,29 @@
+/* Shared bounded popup: existing visual language, fixed heading/actions. */
+html:has(dialog.tx-dialog[open]){overflow:hidden}
+dialog.rules-standard-dialog{max-height:calc(100dvh - 24px)!important;max-width:calc(100vw - 24px)!important;overflow:hidden!important;box-sizing:border-box}
+dialog.rules-standard-dialog[open]{display:flex;flex-direction:column}
+.rules-standard-dialog>.tx-dialog-head{flex:none}
+.rules-standard-dialog>.tx-form{display:flex;flex-direction:column;min-height:0;flex:1}
+.rules-dialog-body{min-height:0;overflow:auto;scrollbar-width:none;-ms-overflow-style:none;padding:2px 2px 12px;flex:1}
+.rules-dialog-body::-webkit-scrollbar,.rules-standard-dialog *::-webkit-scrollbar{display:none;width:0;height:0}
+.rules-standard-dialog *{scrollbar-width:none}
+.rules-standard-dialog .tx-dialog-actions,.rules-standard-dialog .tx-form-error{flex:none}
+.rules-standard-dialog .tx-dialog-actions{padding-top:12px;margin-top:0}
+.rules-large-dialog{width:min(1100px,calc(100vw - 24px))!important;height:min(720px,calc(100dvh - 24px))}
+.rules-payment-dialog{width:min(1060px,calc(100vw - 24px))!important;height:min(620px,calc(100dvh - 24px))!important;overflow:hidden!important}
+.rules-payment-dialog[open]{display:flex;flex-direction:column}
+.rules-payment-dialog>.tx-form{display:flex;flex-direction:column;flex:1;min-height:0}
+.rules-payment-dialog .tx-fields{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 20px;align-content:start}
+.rules-payment-debt-choice{display:block;margin-bottom:18px}
+.rules-payment-check{align-self:center;display:flex;gap:10px;align-items:center}
+.rules-payment-check input{width:16px;height:16px;flex:none}
+.rules-payment-dialog [hidden]{display:none!important}
+@media(max-width:760px){.rules-payment-dialog .tx-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.rules-payment-dialog .tx-fields{grid-template-columns:1fr}.rules-payment-dialog{height:calc(100dvh - 24px)!important}}
+
+.rules-trade-actions{display:flex;align-items:center;gap:14px;margin-top:8px}.rules-trade-actions button{padding:2px 0;min-height:24px}.rules-trade-actions [data-rules-delete-trade]{color:#ff686b}
+
+.rules-payment-debt-choice{display:flex;flex-direction:column;gap:10px}.rules-payment-debt-choice .rules-select{width:100%}
+
+.debt-row-actions{justify-content:flex-end}.debt-row-actions>.tx-icon-button{background:#343c3d;flex-shrink:0}.debt-row-actions>.tx-icon-button:hover{background:#3c4546}.tx-table td:has(>.debt-row-actions){padding-right:20px;width:90px}
+
