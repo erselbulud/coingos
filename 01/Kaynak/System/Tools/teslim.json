@@ -1,4 +1,5 @@
 {
+  "dagitim": "GitHub Public · Firebase web ayarları hariç · V56 kaynak kopyası",
   "kaynak": {
     "AGENTS.md": "a8a065307514daaf761e7e500bb1f50d70d307ff0bcb3435df3c001d629d2320",
     "App/Dil/ceviri.js": "c4fc60d07bd0a1de59b8fdcdae8bd7e47d0e12edbb69e4adc626f3ecd432d51d",
@@ -108,7 +109,7 @@
     "App/Stil/temel.css": "6cd23398247282458e09045846fbbc9c752e70b8ba80ef0bb74fb58094a33212",
     "App/Stil/varlik-borc.css": "4cb5296d3b6fb2c9db77d9e86f6e3523571602a0dc6140e6e6afc48376307664",
     "App/Stil/yatirim.css": "2e25e927eb2bb32ce55d127223b496a2c8f79424c36574de3a9058fda51b77b4",
-    "App/Veri/baglanti.js": "a9dab17c387fd189e100c55adb6c9ce3d51d1e689c55ef0bc3f3fadf2b7f5f3c",
+    "App/Veri/baglanti.js": "1c4421526a26303988becefe71fa104cab070661eb7bbe3b184c4e70083d8e16",
     "App/Veri/cihaz-deposu.js": "11e4103b30a3dac918ab85bf10e48567a16330596a6f4e5749a4982eb5823ce6",
     "App/Veri/donusum.js": "bfab70f24cb3ce4f4b093f94b259a6d9817a13680c2077ced54e39002eec645f",
     "App/Veri/esitleme.js": "ebdb28b0d8cee6c4e972b75292bee251b6f62100e88035649ee8cf4223dcead0",
@@ -147,18 +148,18 @@
   "yayin": {
     ".firebaserc": "b2edf5eac123f0a156e0b2af5fa3f675da27e257c0e805b73f55180a218637c8",
     "firebase.json": "54a0ea9c9f94827830efa2be90b93a8788e535a800b7596a035aa6ec3008e7cb",
-    "public/Finance-Assets.html": "5fdcf46171348aa944308e09f3a8d8a37810accd701739b5c489b22750c2a447",
-    "public/Finance-Crypto.html": "5fdcf46171348aa944308e09f3a8d8a37810accd701739b5c489b22750c2a447",
-    "public/Finance-Dashboard.html": "a6595b7d9eacbfa89e918a2af4e2dec5a3f6e6fe3ae6c80d72302935afa52f7b",
+    "public/Finance-Assets.html": "52da04766b1b7a7686e879d5aeec81f676d1aa45c3fdf3b01c5047c3d054af39",
+    "public/Finance-Crypto.html": "52da04766b1b7a7686e879d5aeec81f676d1aa45c3fdf3b01c5047c3d054af39",
+    "public/Finance-Dashboard.html": "19d4dc9bb5b871db91ad80ebb8e25d8c09652ee1ad457dfe4a48dbe4d2537d3c",
     "public/Finance-Debts.html": "c865599394c5313b429fe72dbf3ff6e77b65fca2af600ad8235ee8ef5ecde168",
-    "public/Finance-Income.html": "1bbc8115f9e6bbdc9be6e1faa15e2f6256f934466a423beb3f38b900712357aa",
-    "public/Finance-Investments.html": "5fdcf46171348aa944308e09f3a8d8a37810accd701739b5c489b22750c2a447",
-    "public/Finance-Transactions.html": "1bbc8115f9e6bbdc9be6e1faa15e2f6256f934466a423beb3f38b900712357aa",
+    "public/Finance-Income.html": "518685c4c18264f7f0cc2afd023ec67852a2466d44398046751349f3479a3ef3",
+    "public/Finance-Investments.html": "52da04766b1b7a7686e879d5aeec81f676d1aa45c3fdf3b01c5047c3d054af39",
+    "public/Finance-Transactions.html": "518685c4c18264f7f0cc2afd023ec67852a2466d44398046751349f3479a3ef3",
     "public/app-a46a5b8101716e54.css": "a46a5b8101716e54181f343e0e96dce111c93ee011413e89e54de51cae1b49a3",
-    "public/app-ab2fbc21dfe44b43.js": "ab2fbc21dfe44b4312ad7fc42e37e08bcd3a0c9b2447da2b7a8aef877786707a",
+    "public/app-ef1dc5c4998213b1.js": "ef1dc5c4998213b19034a9fa34418666d8f33e075854f907ccd307cb0d895ffa",
     "public/coingos-logo.png": "4202a919ee7460ffde8271a14cda69f3052a8b7c9bfe01c568a6e8f47d30f0c8",
     "public/expense-import-example.json": "7a2a35ae03707626109734224b33c169a0199f35f5ee722efba9e16a45f0602d",
-    "public/index.html": "a6595b7d9eacbfa89e918a2af4e2dec5a3f6e6fe3ae6c80d72302935afa52f7b",
+    "public/index.html": "19d4dc9bb5b871db91ad80ebb8e25d8c09652ee1ad457dfe4a48dbe4d2537d3c",
     "public/personal-logo.png": "03d81aef5096eb1c6906cfd202a26e32dce9228f54b5e74539ffb78b7e703065",
     "public/sw.js": "32d93a880bff43c92d088e81c930435534c89dded07d1a0d6a78563a74fbbc48"
   }
