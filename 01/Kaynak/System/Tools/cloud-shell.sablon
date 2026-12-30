@@ -1,0 +1,9 @@
+(
+  set -euo pipefail
+  work="$(mktemp -d)"
+  trap 'rm -rf -- "$work"' EXIT
+  cp -- "$HOME/Coingos_v@@SURUM@@.zip" "$work/paket.zip"
+  printf '%s  %s\n' '@@OZET@@' "$work/paket.zip" | sha256sum -c -
+  unzip -q "$work/paket.zip" -d "$work"
+  bash "$work/Coingos_v@@SURUM@@/deploy.sh" @@SURUM@@
+)

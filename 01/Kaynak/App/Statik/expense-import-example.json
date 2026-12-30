@@ -1,0 +1,16 @@
+[
+  {
+    "description": "Berber",
+    "date": "06.12.2026",
+    "category": "Kişisel Bakım",
+    "amountTL": "350,00",
+    "usdRate": "43,20"
+  },
+  {
+    "description": "Market alışverişi",
+    "date": "2026-12-05",
+    "category": "Yeme & İçme",
+    "amountTL": 1250.5,
+    "usdRate": 43.15
+  }
+]

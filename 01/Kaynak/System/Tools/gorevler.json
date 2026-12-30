@@ -1,0 +1,110 @@
+[
+  [
+    "Kripto kur çizgisi",
+    "kripto seçili kur alt çizgi çizgisi çizgiyi seçici switch",
+    "KRP-004 KRP-002",
+    "Stil/kripto-kur.css",
+    ".crypto-rate-modes button[aria-pressed=true]::after",
+    "Davranış değişirse Ekranlar/Kripto/kar-zarar.js",
+    "gorunum"
+  ],
+  [
+    "İşlem Kuru ve Bugünün Kuru",
+    "kripto işlem kuru bugünün bugünkü kur değerleme",
+    "KRP-002 FIN-007",
+    "Ekranlar/Kripto/kar-zarar.js",
+    "crypto-rate-modes",
+    "Hesap değişirse Finans/kripto-defteri.js",
+    "finansman"
+  ],
+  [
+    "Gelir ve harcama filtreleri",
+    "gelir harcama kaynak filtre uzun isim ad kesil taşma",
+    "HAR-004 UI-005 UI-006",
+    "Stil/ekranlar.css",
+    "categoryFilter",
+    "Ortak açılır liste etkilenirse Ortak/acilir-menu.js",
+    "gorunum"
+  ],
+  [
+    "Finansman Maliyeti",
+    "finansman maliyet kredi masraf gecikme faiz sigorta anapara",
+    "BOR-005 FIN-008",
+    "Finans/rapor-donemleri.js",
+    "coingosExpenseCategory",
+    "Bakiye için Finans/finans-motoru.js",
+    "finansman"
+  ],
+  [
+    "Ekstre talimatı",
+    "ekstre prompt talimat kopyala varsayılan",
+    "HAR-005",
+    "Ekranlar/Harcamalar/ekstre-talimatlari.js",
+    "defaultExpensePrompt",
+    "Özel metin için Ekranlar/Harcamalar/ekstre-aktarimi.js",
+    "ekstre"
+  ],
+  [
+    "Ekstre yükleme",
+    "ekstre yükle json harcama ekle içe aktar kategori doğrula",
+    "HAR-002 HAR-003 HAR-005",
+    "Ekranlar/Harcamalar/json-okuma.js",
+    "function oh",
+    "Önizleme için Ekranlar/Harcamalar/ekran.js",
+    "ekstre"
+  ],
+  [
+    "Kullanma kılavuzu",
+    "yardım kılavuz sekme başlarken klavye rehber",
+    "UI-010 UI-009",
+    "Ortak/yardim.js",
+    "selectChapter",
+    "Dil/sozluk.js ve Stil/kripto-kur.css",
+    "kilavuz"
+  ],
+  [
+    "Çevrimdışı ödeme tekrarı",
+    "internet çevrimdışı eşitleme iki çift defa kez tekrar kuyruk sekme",
+    "VER-004 VER-005 VER-006",
+    "Veri/esitleme.js",
+    "revision",
+    "Bulut kaydı için Veri/firestore.js ve Ekranlar/Borclar/odeme.js",
+    "veri"
+  ],
+  [
+    "Kart ödemesi",
+    "kart ödeme borç taksit ekstre bakiye",
+    "BOR-002 VER-004",
+    "Ekranlar/Borclar/odeme.js",
+    "paymentDebt",
+    "Bağlı hareket için Veri/finans-islemleri.js",
+    "finansman"
+  ],
+  [
+    "Geçmiş kur",
+    "kur tarih döviz geçmiş dolar",
+    "FIN-007",
+    "Finans/gecmis-kurlar.js",
+    "USD",
+    "Kullanıcı arayüzü seçimi için KRP-002",
+    "finansman"
+  ],
+  [
+    "Kredi kartı görünümü",
+    "kart ok düğme tutar işlemler hizalama",
+    "BOR-004 UI-008",
+    "Stil/kredi-karti.css",
+    ".rules-card-navigation",
+    "Yapı değişirse Ekranlar/Borclar/kart-listesi.js",
+    "gorunum"
+  ],
+  [
+    "Paketleme ve geri dönüş",
+    "deploy sürüm yedek dönüş paket yayın",
+    "DEP-001 VER-007",
+    "../System/Tools/paketle.py",
+    "--komut",
+    "Veri biçimi için Veri/donusum.js",
+    "paket"
+  ]
+]
